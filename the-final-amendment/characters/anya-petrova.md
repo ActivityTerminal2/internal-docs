@@ -109,6 +109,6 @@ Canonical VO for the Jinx / Anya Petrova character dossier. Third-person narrato
 ## Related docs
 
 - [Marcus Thorne / Grave](marcus-thorne.md)
-- [Silas Croft / Warden](silas-croft.md)
+- [Cyrus Croft / Warden](cyrus-croft.md)
 - [Silus Vane](silus-vane.md)
 - [Back story dump](../back-story.txt)

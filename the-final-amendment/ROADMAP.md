@@ -26,7 +26,7 @@ The core single-player-vs-bots experience.
 | ✅      | Finite ammo + weapon pods that respawn over time                                         |
 | ✅      | Energy, overdrive, shields, and ram mechanics                                            |
 | ✅      | Bot AI — targeting, weapon use, mine-laying, pickup seeking                              |
-| ✅      | Enhanced GS rendering (PS2-style) with CRT filter and quality tiers                      |
+
 | ✅      | Driver backstories with narration audio                                                  |
 | ✅      | Animated main menu showcase (cars drive, aim, and attack in a black void)                |
 | ✅      | Menu + match music with backstory ducking                                                |

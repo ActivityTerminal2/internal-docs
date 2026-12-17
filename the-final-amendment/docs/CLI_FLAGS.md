@@ -8,7 +8,7 @@ Project Dusk parses command-line arguments at startup in the **Bootstrap** scene
 
 ```bash
 # Windows
-ProjectDusk.exe --quality=high --crt=medium --fps=60
+ProjectDusk.exe --fps=60
 
 # Linux
 ./ProjectDusk.x86_64 --windowed --width=1280 --height=720
@@ -34,17 +34,11 @@ Arguments are case-insensitive. Boolean flags without `=value` are treated as `t
 
 ---
 
-## Graphics & Enhanced GS
+## Graphics
 
 | Flag | Type | Default | Effect |
 |------|------|---------|--------|
-| `--quality=low\|medium\|high` | enum | `medium` | Enhanced GS enhancement tier via `PS2RenderProfile` |
 | `--fps=<int>` | int | `60` | Target frame rate (`Application.targetFrameRate`) |
-| `--no-crt` | bool | off | Disable CRT post-process filter entirely |
-| `--crt=low\|medium\|high` | enum | From settings | CRT filter preset strength |
-| `--crt-strength=<0.0-1.0>` | float | `0.6` | Fine-grained CRT intensity override |
-
-Quality tiers map to [ENHANCED_GS_RENDERING.md](ENHANCED_GS_RENDERING.md) Low / Medium / High tables.
 
 ---
 
@@ -98,7 +92,7 @@ Phase 1 flags are parsed and logged; session implementations activate in later p
 
 ```bash
 # Phase 3 — LAN host (future)
-ProjectDusk.exe --host-lan --quality=medium
+ProjectDusk.exe --host-lan
 
 # Phase 3 — LAN client (future)
 ProjectDusk.exe --join=192.168.1.42:7777
@@ -135,8 +129,6 @@ public sealed class LaunchConfig
     public GraphicsQualityTier QualityTier { get; }
     public bool NoHud { get; }
     public bool NoSound { get; }
-    public bool NoCrt { get; }
-    public CrtPreset CrtPreset { get; }
     public bool SaveUnencrypted { get; }
     public NetworkLaunchMode NetworkMode { get; }  // stub
     public string JoinEndpoint { get; }
@@ -151,7 +143,6 @@ public sealed class LaunchConfig
 ## Related Documents
 
 - [ARCHITECTURE.md](ARCHITECTURE.md) — bootstrap flow
-- [ENHANCED_GS_RENDERING.md](ENHANCED_GS_RENDERING.md) — quality tiers
 - [SAVE_FORMAT.md](SAVE_FORMAT.md) — `--save-unencrypted`
 - [MULTIPLAYER.md](MULTIPLAYER.md) — networking flags
 - [BUILD.md](BUILD.md) — building executables

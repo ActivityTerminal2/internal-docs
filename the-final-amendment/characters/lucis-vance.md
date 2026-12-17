@@ -113,6 +113,6 @@ Canonical VO for the Glitch / Lucis Vance character dossier. Third-person narrat
 
 - [Marcus Thorne / Grave](marcus-thorne.md)
 - [Anya Petrova / Jinx](anya-petrova.md)
-- [Silas Croft / Warden](silas-croft.md)
+- [Cyrus Croft / Warden](cyrus-croft.md)
 - [Silus Vane](silus-vane.md)
 - [Back story dump](../back-story.txt)

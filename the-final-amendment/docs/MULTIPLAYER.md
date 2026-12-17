@@ -168,7 +168,7 @@ flowchart LR
 
 ### Headless Server Rules
 
-- **No Enhanced GS render** — skips `PS2GSRenderer`, UI, audio
+- **Headless** — skips rendering, UI, and audio
 - CLI: `--dedicated-server --port=7777 --arena=Industrial_01 --bots=2 --max-players=4`
 - Docker stub: `tools/docker/Dockerfile`
 - Same wire protocol and `ICombatCommand` serialization as LAN

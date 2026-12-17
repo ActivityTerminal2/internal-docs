@@ -1,6 +1,6 @@
 # Rankings Website
 
-Phase 5 **Project Dusk** leaderboard and profile site — themed to match the game's dark industrial aesthetic and **Enhanced GS Rendering Engine** branding.
+Phase 5 **Project Dusk** leaderboard and profile site — themed to match the game's dark industrial aesthetic.
 
 Phase 1 stub: `website/README.md` + `website/public/placeholder.html` + this design spec.
 
@@ -73,28 +73,10 @@ Shared with in-game UI (Venice.ai palette):
   --space-xl:  48px;
 
   /* Effects */
-  --crt-scanline-opacity: 0.08;
   --avatar-ring-color:    var(--color-accent-rust);
   --avatar-size-sm:       32px;
   --avatar-size-md:       64px;
   --avatar-size-lg:       128px;
-}
-```
-
-### Optional CRT CSS (Home / About Only)
-
-Subtle scanline overlay — **not** on data-heavy leaderboard tables (readability):
-
-```css
-.crt-overlay {
-  pointer-events: none;
-  background: repeating-linear-gradient(
-    0deg,
-    transparent,
-    transparent 2px,
-    rgba(0, 0, 0, var(--crt-scanline-opacity)) 2px,
-    rgba(0, 0, 0, var(--crt-scanline-opacity)) 4px
-  );
 }
 ```
 
@@ -198,7 +180,6 @@ Data: `GET /api/v1/profile/{id}`
 
 - Centered **Project Dusk** logo (`docs/assets/logo.png`)
 - Tagline: *Twisted Metal Black–inspired arena vehicular combat*
-- **Enhanced GS Rendering Engine** blurb with link to GitHub `docs/ENHANCED_GS_RENDERING.md`
 - Download buttons → GitHub Releases (Windows ZIP, Linux tar.gz)
 - Top 5 players widget from leaderboards API
 - Footer: MIT license, [AI_CODED.md](https://github.com/.../AI_CODED.md) link, TM Black–inspired disclaimer
@@ -210,8 +191,7 @@ Data: `GET /api/v1/profile/{id}`
 1. **MIT License** — link to repo LICENSE
 2. **100% AI-coded** — link to AI_CODED.md
 3. **Original IP disclaimer** — inspired by Twisted Metal Black style; not affiliated with Sony or SingleTrac
-4. **Enhanced GS Rendering Engine** — upgraded Graphics Synthesizer for PS2-like games
-5. **Meshy.ai / Venice.ai** — asset generation credits
+4. **Meshy.ai / Venice.ai** — asset generation credits
 
 ---
 
@@ -290,5 +270,4 @@ Configure `WEBSITE_URL` in game build constants.
 
 - [ONLINE_PROFILES.md](ONLINE_PROFILES.md) — profile fields and API contract
 - [VENICE_PROMPTS.md](VENICE_PROMPTS.md) — avatar and banner art
-- [ENHANCED_GS_RENDERING.md](ENHANCED_GS_RENDERING.md) — engine branding
 - [AI_CODED.md](../AI_CODED.md) — disclosure for About page

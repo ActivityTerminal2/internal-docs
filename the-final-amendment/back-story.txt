@@ -26,17 +26,17 @@ Heavy assault/tank. Best used for breaking through enemy defenses and sustained 
 
 Riveter
 driver: Warden
-real name: Silas Croft
+real name: Cyrus Croft
 backstory:
-Silas Croft was a brilliant architect who initially believed in Silus Vane's vision of a unified world government. As a child, he was fascinated by Roman engineering and gladiatorial games, seeing them as a way to channel humanity's violent tendencies into controlled spectacle. When Vane announced his plan to create modern arenas, Silas saw it as an opportunity to perfect what the Romans had started.
+Cyrus Croft was a brilliant architect who initially believed in Silus Vane's vision of a unified world government. As a child, he was fascinated by Roman engineering and gladiatorial games, seeing them as a way to channel humanity's violent tendencies into controlled spectacle. When Vane announced his plan to create modern arenas, Cyrus saw it as an opportunity to perfect what the Romans had started.
 
-His first arena design was praised for its innovative death traps and strategic weapon placements. But as he built more arenas, Silas grew increasingly disturbed by Vane's cruelty and the random nature of who was imprisoned. He began secretly designing flaws into his blueprints—hidden passages that could allow prisoners to escape, weak points in the structure that might collapse during particularly brutal matches.
+His first arena design was praised for its innovative death traps and strategic weapon placements. But as he built more arenas, Cyrus grew increasingly disturbed by Vane's cruelty and the random nature of who was imprisoned. He began secretly designing flaws into his blueprints—hidden passages that could allow prisoners to escape, weak points in the structure that might collapse during particularly brutal matches.
 
-Silas's downfall came when he designed an arena with a special viewing area for Vane's fourth lieutenant, who managed the betting operations. Unknown to Silas, a rival of the lieutenant used this opportunity to frame Silas for match-fixing. Evidence was planted suggesting Silas had designed the arena to favor certain contestants who were part of a betting ring.
+Cyrus's downfall came when he designed an arena with a special viewing area for Vane's fourth lieutenant, who managed the betting operations. Unknown to Cyrus, a rival of the lieutenant used this opportunity to frame Cyrus for match-fixing. Evidence was planted suggesting Cyrus had designed the arena to favor certain contestants who were part of a betting ring.
 
-When confronted, Silas couldn't explain the real flaws he had built into the design without revealing his sympathy for the prisoners. Vane, seeing this as betrayal, ordered Silas to be imprisoned and forced to participate in the games he created. The irony wasn't lost on Silas as he entered his own arena, knowing every trap, every weakness, every possible advantage.
+When confronted, Cyrus couldn't explain the real flaws he had built into the design without revealing his sympathy for the prisoners. Vane, seeing this as betrayal, ordered Cyrus to be imprisoned and forced to participate in the games he created. The irony wasn't lost on Cyrus as he entered his own arena, knowing every trap, every weakness, every possible advantage.
 car:
-A custom-built 1998 Vane Industries tactical SUV, originally designed for Silas Croft's personal use while overseeing arena construction. The vehicle features angular armor plating with a distinctive metallic blue finish that can change opacity based on power levels. The most prominent feature is the exposed electromagnetic generator housing that runs along the vehicle's spine, pulsing with blue energy when active. The vehicle sits on six heavy-duty tires with run-flat capability.
+A custom-built 1998 Vane Industries tactical SUV, originally designed for Cyrus Croft's personal use while overseeing arena construction. The vehicle features angular armor plating with a distinctive metallic blue finish that can change opacity based on power levels. The most prominent feature is the exposed electromagnetic generator housing that runs along the vehicle's spine, pulsing with blue energy when active. The vehicle sits on six heavy-duty tires with run-flat capability.
 Support/control. Best used for disrupting enemy formations and providing tactical advantages to teammates. The EMP shockwave is particularly effective at breaking up coordinated attacks and creating opportunities for allies.
 
 Rustbucket

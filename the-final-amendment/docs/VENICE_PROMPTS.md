@@ -245,5 +245,5 @@ Generate **6 variants** with different skyline/sky tones. Save as `banner_01.png
 
 - [MESHY_PROMPTS.md](MESHY_PROMPTS.md) — 3D assets
 - [WEBSITE.md](WEBSITE.md) — web theme and Gravatar fallback sprites
-- [ENHANCED_GS_RENDERING.md](ENHANCED_GS_RENDERING.md) — HUD renders sharp over CRT
+
 - [AI_CODED.md](../AI_CODED.md) — Venice.ai disclosure

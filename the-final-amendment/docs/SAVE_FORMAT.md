@@ -185,7 +185,7 @@ Document exact Company/Product names in build settings when Unity project is cre
 
 `settings.json` lives alongside saves but is **plain JSON**:
 
-- Display, audio, input, graphics quality, CRT settings
+- Display, audio, input, graphics quality
 - Low tamper risk; users may edit freely
 - CLI flags override at launch; Settings menu writes back to file
 

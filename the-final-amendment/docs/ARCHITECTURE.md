@@ -8,9 +8,8 @@ High-level map of systems, data flow, and extension points. Phase 1 ships offlin
 
 1. **No singleton "the player"** — resolve `PlayerSlotId` → `ILocalCombatant` → `CombatVehicle`.
 2. **Server-authoritative mutations** — damage, pickups, and match state go through `CombatCommandBus` (LAN-ready from day one).
-3. **GS-only rendering** — quality tiers scale Enhanced GS knobs; URP Lit/PBR is never enabled.
-4. **Data-driven content** — vehicles, arenas, weapons, and pickups are ScriptableObjects.
-5. **AI traceability** — Meshy and Venice assets carry metadata components; code tagged `@ai-generated`.
+3. **Data-driven content** — vehicles, arenas, weapons, and pickups are ScriptableObjects.
+4. **AI traceability** — Meshy and Venice assets carry metadata components; code tagged `@ai-generated`.
 
 ---
 
@@ -51,11 +50,6 @@ flowchart TB
     Schemes[ControlScheme Classic/RunNGun/ControlFreak]
   end
 
-  subgraph render [Rendering Layer]
-    GS[PS2GSRenderer]
-    Profile[PS2RenderProfile]
-    CRT[PS2 CRTFilter]
-  end
 
   subgraph net [Networking Layer — stubs Phase 1]
     Session[INetworkSession]
@@ -83,7 +77,6 @@ flowchart TB
   CV --> Turbo
   DM --> Pickups
   DM --> Bots
-  GS --> Profile --> CRT
   DM --> Session --> Transport
   DM --> CmdBus
   Account --> ProfileClient
@@ -99,7 +92,6 @@ flowchart TB
 3. `SettingsManager` loads `settings.json` (CLI overrides applied).
 4. `SaveManager` initializes save directory.
 5. `AudioManager` applies `--nosound` / volume groups.
-6. `PS2RenderProfile` applies quality tier and CRT settings.
 7. **ActivityTerminal 2** PS2-style boot splash (logo + chime), skippable with any input or `--noboot`.
 8. Transition to **MainMenu** scene.
 
@@ -161,20 +153,6 @@ InputDevice → CombatInputRouter → ControlScheme mapping → CombatVehicle ac
 - Energy attack combos detected in router (D-pad sequence + LT fire)
 
 Full bindings: [CONTROLS.md](CONTROLS.md).
-
----
-
-## Rendering Architecture
-
-**Enhanced GS Rendering Engine** — see [ENHANCED_GS_RENDERING.md](ENHANCED_GS_RENDERING.md).
-
-```
-Scene geometry (Meshy 3D) → PS2/* shaders → PS2GSRenderer forward pass → CRT filter → Sharp UI overlay
-```
-
-- `PS2RenderProfile` drives fog, lights, shadows, texture caps, CRT preset
-- Settings **Graphics Quality** maps to Low / Medium / High tiers
-- HUD and menus render **after** CRT (sharp by default)
 
 ---
 
@@ -283,7 +261,6 @@ interface ICombatCommand { /* DriveInput, FireWeapon, ApplyDamage, ... */ }
 
 ## Related Documents
 
-- [ENHANCED_GS_RENDERING.md](ENHANCED_GS_RENDERING.md) — renderer spec
 - [SAVE_FORMAT.md](SAVE_FORMAT.md) — `.pdusk` encryption
 - [CONTROLS.md](CONTROLS.md) — input bindings
 - [CLI_FLAGS.md](CLI_FLAGS.md) — launch arguments

@@ -74,7 +74,7 @@ Adds `Assets/Content/Public` + `Assets/Content/Internal` submodules and merges i
 | [characters/lucis-vance.md](characters/lucis-vance.md) | Lucis Vance / Glitch (Tick) |
 | [characters/dale-everett.md](characters/dale-everett.md) | Dale Everett / Lawman (Crown Vic) |
 | [characters/silus-vane.md](characters/silus-vane.md) | Silus Vane (world leader / games host) |
-| [characters/silas-croft.md](characters/silas-croft.md) | Silas Croft / Warden (Riveter) |
+| [characters/cyrus-croft.md](characters/cyrus-croft.md) | Cyrus Croft / Warden (Riveter) |
 | [back-story.txt](back-story.txt) | Original lore dump |
 
 ## Related host files

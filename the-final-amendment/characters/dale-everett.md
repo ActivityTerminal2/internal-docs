@@ -47,7 +47,7 @@ The other drivers find him unnerving for one reason above all: **he is polite**.
 |-----------|------|
 | **Silus Vane** | Commissioned the propaganda show; put Lawman in the games as spectacle. |
 | **All drivers** | “Perps,” “suspects,” or “civilians” in his episode structure — never peers. |
-| **Warden** (Silas Croft) | Built the “set”; Lawman may treat arena geometry as a precinct map. |
+| **Warden** (Cyrus Croft) | Built the “set”; Lawman may treat arena geometry as a precinct map. |
 
 ---
 
@@ -121,7 +121,7 @@ Canonical VO for the Lawman / Dale Everett character dossier. Third-person narra
 ## Related docs
 
 - [Silus Vane](silus-vane.md)
-- [Silas Croft / Warden](silas-croft.md)
+- [Cyrus Croft / Warden](cyrus-croft.md)
 - [Anya Petrova / Jinx](anya-petrova.md)
 - [Marcus Thorne / Grave](marcus-thorne.md)
 - [Lucis Vance / Glitch](lucis-vance.md)

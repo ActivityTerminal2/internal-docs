@@ -10,7 +10,7 @@ Project Dusk uses **[Meshy.ai](https://www.meshy.ai/)** for **3D meshes and AI t
 2. **AI Texturing pass** — apply texture keywords below.
 3. **Export** — FBX or GLB + diffuse textures (prefer CC0/community license when possible).
 4. **Import** — `Assets/_ProjectDusk/Art/Models/`
-5. **Import preset** — assign `PS2/Lit` (or `PS2/AlphaTest` for cutouts); cap texture size per quality tier.
+5. **Import preset** — assign default material; cap texture size per quality tier.
 6. **Metadata** — add `MeshyAssetMetadata` component (prompt, model URL/id, date).
 
 ---
@@ -132,7 +132,7 @@ PS2-era vehicular combat texture, rust and scratched metal, hazard stripes, dark
 - [ ] Pivot: ground center for vehicles; base corner for modular walls
 - [ ] Normals: consistent outward; no inverted faces
 - [ ] UVs: single UV set; minimal stretching on hero faces
-- [ ] Shader: `PS2/Lit` assigned via import preset
+- [ ] Shader: default material assigned via import preset
 - [ ] Collider: separate simplified mesh or box collider added in Unity
 - [ ] `MeshyAssetMetadata` filled in
 
@@ -153,6 +153,6 @@ PS2-era vehicular combat texture, rust and scratched metal, hazard stripes, dark
 ## Related Documents
 
 - [VENICE_PROMPTS.md](VENICE_PROMPTS.md) — 2D art prompts
-- [ENHANCED_GS_RENDERING.md](ENHANCED_GS_RENDERING.md) — shader and texture tiers
+
 - [ARENAS.md](ARENAS.md) — arena layout using these props
 - [AI_CODED.md](../AI_CODED.md) — Meshy.ai disclosure

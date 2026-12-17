@@ -56,7 +56,7 @@ How to use this file:
 - Per-arena music tracks and stingers
 - Dynamic music that reacts to match intensity
 - More voice barks per driver
-- Extra GS-era post effects (scanline presets, dithering options)
+
 
 ## Online & Community
 

@@ -6,7 +6,7 @@
 
 > Private lore. Do not ship in public READMEs. Lives in [internal-docs](https://github.com/ActivityTerminal2/internal-docs).
 
-**Name note:** Spelling is **Silus** Vane (not Silas). **Silas Croft** is Warden / Riveter — a different man.
+**Name note:** Spelling is **Silus** Vane. **Cyrus Croft** is Warden / Riveter — a different man.
 
 ---
 
@@ -61,7 +61,7 @@ Victory is not freedom by default. The champion earns an audience: **one request
 
 | Character | Link |
 |-----------|------|
-| **Warden** (Silas Croft) | Once a true believer; designed arenas for Vane; framed; forced to fight in his own machines. |
+| **Warden** (Cyrus Croft) | Once a true believer; designed arenas for Vane; framed; forced to fight in his own machines. |
 | **Jinx** (Anya Petrova) | Resistance courier; parents opposed Vane’s rise and were executed. |
 | **Grave** (Marcus Thorne) | Uses Vane’s prisons/games as the only path to Glitch. |
 | **Glitch** (Lucis Vance) | Early volunteer; Vane’s ideal monster-as-spectacle. |
@@ -73,7 +73,7 @@ Victory is not freedom by default. The champion earns an audience: **one request
 - Cadence: sermon, parable, “we” and “order,” never “I was wrong.”
 - Public lines sound generous; private orders are cold logistics.
 - Do not soften him into a misunderstood idealist — the Colosseum lesson is the point.
-- Distinguish from **Silas Croft** in dialogue and UI (Silus vs Silas).
+- Distinguish from **Cyrus Croft** in dialogue and UI.
 
 ---
 
@@ -112,6 +112,6 @@ Canonical VO for the Silus Vane boot / title intro. Keep delivery sermon-slow; e
 
 ## Related docs
 
-- [Silas Croft / Warden](silas-croft.md)
+- [Cyrus Croft / Warden](cyrus-croft.md)
 - [Marcus Thorne / Grave](marcus-thorne.md)
 - [Back story dump](../back-story.txt)

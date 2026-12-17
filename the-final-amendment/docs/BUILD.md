@@ -110,8 +110,8 @@ Contains `saves/*.pdusk` and `settings.json`. See [SAVE_FORMAT.md](SAVE_FORMAT.m
 ### Display
 
 - Native resolution: **1280×800**
-- Default quality: **Medium** Enhanced GS tier
-- Test CRT filter at Medium preset for readability on LCD
+- Default quality: **Medium**
+
 
 ### Controls
 
@@ -161,7 +161,6 @@ Proton is not required for the native build.
 |---------|------------------------|
 | Quality | Medium |
 | FPS | 60 (`--fps=60` default) |
-| CRT | Medium preset |
 | Resolution | 1280×800 fullscreen |
 
 ---
@@ -211,7 +210,7 @@ For dedicated servers on cloud VPS, open the same port in the provider's securit
 | Linux build missing execute bit | `chmod +x ProjectDusk.x86_64` |
 | Controller not detected on Linux | Install udev rules; verify HIDrogen package |
 | Pink materials | URP asset not included in build — check Graphics settings |
-| CRT too dark on Deck | Lower CRT strength in Settings or `--crt=low` |
+
 | Saves not found | Check `persistentDataPath` log line in `Player.log` |
 
 ### Log Locations
@@ -227,5 +226,5 @@ For dedicated servers on cloud VPS, open the same port in the provider's securit
 
 - [CLI_FLAGS.md](CLI_FLAGS.md) — launch arguments for testing builds
 - [MULTIPLAYER.md](MULTIPLAYER.md) — LAN and dedicated server ports
-- [ENHANCED_GS_RENDERING.md](ENHANCED_GS_RENDERING.md) — quality tiers
+
 - [CONTROLS.md](CONTROLS.md) — Steam Deck bindings

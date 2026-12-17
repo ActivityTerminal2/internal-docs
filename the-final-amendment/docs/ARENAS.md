@@ -1,6 +1,6 @@
 # Arenas
 
-Project Dusk Phase 1 ships one playable industrial deathmatch arena and one stub for rotation testing. All arenas use Meshy.ai modular props with Enhanced GS dark industrial lighting.
+Project Dusk Phase 1 ships one playable industrial deathmatch arena and one stub for rotation testing. All arenas use Meshy.ai modular props with dark industrial lighting.
 
 ---
 
@@ -45,26 +45,26 @@ Project Dusk Phase 1 ships one playable industrial deathmatch arena and one stub
 
 | Feature | Description |
 |---------|-------------|
-| **Central toxic pit** | Damage-over-time volume; visual green glow via `PS2/Water` + particles |
+| **Central toxic pit** | Damage-over-time volume; visual green glow via water material + particles |
 | **Four ramps** | Jump shortcuts; risk landing near pit edge |
 | **Crate clusters** | Cover; destructible barrel stubs near NE cluster |
 | **Modular walls** | Meshy factory wall segments; limits sightlines |
 | **Spawn points** | 4 fixed points (N row); used by humans and bots |
 | **Pickup nodes** | 6 fixed respawn locations — health, weapons, turbo |
 | **Bounds** | Invisible kill plane below pit; wall colliders on perimeter |
-| **Skybox** | Enclosed smog-dome — `PS2/Sky` gradient, no visible horizon |
+| **Skybox** | Enclosed smog-dome gradient skybox, no visible horizon |
 | **Ambient audio** | Distant machinery loop, toxic bubble SFX near pit |
 
-### Lighting (Enhanced GS)
+### Lighting
 
 | Light | Type | Notes |
 |-------|------|-------|
 | Sun | Directional | Dim, amber-grey — mostly occluded by smog dome |
 | Sodium floods | Point (vertex) | 4–6 flickering industrial lamps |
 | Pit glow | Point (green) | Toxic pit emissive fake |
-| Vehicle headlights | Per-vehicle second pass | Emissive `PS2/Unlit` |
+| Vehicle headlights | Per-vehicle second pass | Emissive unlit |
 
-**Profile defaults:** Medium tier, fog 120 m, soot fog color `#2a2218`.
+**Lighting defaults:** fog 120 m, soot fog color `#2a2218`.
 
 ### Pickup Spawn Table
 
@@ -163,6 +163,5 @@ public class ArenaDefinition : ScriptableObject
 ## Related Documents
 
 - [MESHY_PROMPTS.md](MESHY_PROMPTS.md) — prop generation prompts
-- [ENHANCED_GS_RENDERING.md](ENHANCED_GS_RENDERING.md) — arena lighting and fog
 - [ARCHITECTURE.md](ARCHITECTURE.md) — DeathmatchManager and ArenaDefinition
 - [MULTIPLAYER.md](MULTIPLAYER.md) — `--arena=` dedicated server flag
